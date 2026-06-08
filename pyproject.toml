@@ -1,0 +1,28 @@
+[project]
+name = "market-intelligence-crawler"
+version = "0.1.0"
+description = "Market intelligence crawler for MarketIntel — vendor discovery, scoring, and sales prospecting"
+authors = [
+    { name = "Jace Ryan", email = "jryan@weavefield.io" }
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.86.0",
+    "beautifulsoup4>=4.14.3",
+    "click>=8.3.1",
+    "dnspython>=2.8.0",
+    "httpx>=0.28.1",
+    "jinja2>=3.1.6",
+    "lxml>=6.0.2",
+    "peewee>=4.0.2",
+    "pillow>=12.1.1",
+    "playwright>=1.58.0",
+    "pydantic>=2.12.5",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.1.0",
+    "python-whois>=0.9.6",
+]
+
+[project.scripts]
+crawl = "src.cli:main"
